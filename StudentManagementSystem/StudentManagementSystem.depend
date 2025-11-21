@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1716734375 source:g:\codeblocksc++\studentmanagementsystem\main.cpp
+	<iostream>
+	<string>
+	<stack>
+	<queue>
+	<vector>
+
